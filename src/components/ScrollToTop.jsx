@@ -2,7 +2,6 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 
 export default function ScrollToTop() {
     const [visible, setVisible] = useState(false)
-    // useRef: track whether component is still mounted to avoid state update on unmounted component
     const mountedRef = useRef(true)
 
     useEffect(() => {

@@ -12,7 +12,8 @@ export default function ProductCard({ title, description, price, image, emoji })
     return (
         <div className="product-card fade-in">
             {image ? (
-                <img src={image} alt={title} className="product-image" onError={e => { e.target.style.display='none'; e.target.nextSibling.style.display='flex' }} />
+                <img src={image} alt={title} className="product-image"
+                     onError={e => { e.target.style.display='none'; e.target.nextSibling.style.display='flex' }} />
             ) : null}
             <div
                 className="product-image-placeholder"
